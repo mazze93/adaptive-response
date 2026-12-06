@@ -21,5 +21,10 @@
     "node": ">=20",
     "pnpm": ">=9"
   },
-  "packageManager": "pnpm@9.15.9"
+  "packageManager": "pnpm@9.15.9",
+  "pnpm": {
+    "overrides": {
+      "ws@>=8.0.0 <8.23.0": "^8.23.1"
+    }
+  }
 }
